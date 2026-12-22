@@ -2,7 +2,7 @@
 
 **🇧🇷 [Português](PLAYBOOK.md) · 🇺🇸 [English](PLAYBOOK.en.md) · 🇪🇸 [Español](PLAYBOOK.es.md)**
 
-Guía (qué es y por qué): https://inematds.github.io/governanca-ia/guia/es/ · Kit: este repositorio.
+Guía (qué es y por qué): https://linnoff88-dev.github.io/arckhe-governanca-ia/guia/es/ · Kit: este repositorio.
 
 ## 1. Lo que vas a construir
 
@@ -61,7 +61,7 @@ governanca/                         ← tu carpeta (fuera del repositorio del ki
 - **Objetivo:** obtener el kit y comprobar que funciona en tu equipo.
 - **Quién:** 🧠 o 🤖
 ```bash
-git clone https://github.com/inematds/governanca-ia
+git clone https://github.com/linnoff88-dev/arckhe-governanca-ia
 cd governanca-ia && python3 -m unittest discover -s tests -t .
 ```
 - **Verificación:** `python3 -m unittest discover -s tests -t .` → `Ran 31 tests … OK`

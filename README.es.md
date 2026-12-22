@@ -1,6 +1,6 @@
 # governanca-ia — gobernanza de sistemas y agentes de IA en 3 niveles
 
-[![governanca-ia](guia/assets/banner-es.jpg)](https://inematds.github.io/governanca-ia/guia/es/)
+[![governanca-ia](capa/capa.png)](https://linnoff88-dev.github.io/arckhe-governanca-ia/guia/es/)
 
 **🇧🇷 [Português](README.md) · 🇺🇸 [English](README.en.md) · 🇪🇸 [Español](README.es.md)**
 
@@ -25,14 +25,14 @@ de madurez también están disponibles en inglés y español. Los demás comando
 
 ## 📖 Guía de uso
 
-Guía completa: **https://inematds.github.io/governanca-ia/guia/es/**
+Guía completa: **https://linnoff88-dev.github.io/arckhe-governanca-ia/guia/es/**
 
 Construir desde cero: [PT](PLAYBOOK.md) · [EN](PLAYBOOK.en.md) · [ES](PLAYBOOK.es.md)
 
 ## Solicitud para pegar en tu IA
 
 ```text
-Usa el kit governanca-ia (https://github.com/inematds/governanca-ia) para gestionar la gobernanza de los agentes y las automatizaciones de mi empresa. Primero pregúntame qué agentes existen, qué hace cada uno, quién es el responsable de negocio de cada uno y qué herramientas usan. Después: (1) clasifica cada acción en la escala R1–R5 (R1 lectura, R2 generación local, R3 modificación de un sistema, R4 publicación/envío/datos de clientes, R5 pago/eliminación/acción irreversible) y, según el nivel de autonomía AL1–AL6 de cada agente, indica qué ejecuta por su cuenta y qué prepara para solicitar aprobación (R5 nunca por su cuenta); (2) completa una ficha de política por agente con el formato de modelos/politica-agente.json; (3) dime en qué nivel estoy (Básico, Avanzado o Enterprise global) y cuáles son las 3 próximas acciones. Si puedes ejecutar programas aquí, descarga el kit y verifica con: python3 -m kit politica <ficha.json> y python3 -m kit maturidade. Mi empresa es:
+Usa el kit governanca-ia (https://github.com/linnoff88-dev/arckhe-governanca-ia) para gestionar la gobernanza de los agentes y las automatizaciones de mi empresa. Primero pregúntame qué agentes existen, qué hace cada uno, quién es el responsable de negocio de cada uno y qué herramientas usan. Después: (1) clasifica cada acción en la escala R1–R5 (R1 lectura, R2 generación local, R3 modificación de un sistema, R4 publicación/envío/datos de clientes, R5 pago/eliminación/acción irreversible) y, según el nivel de autonomía AL1–AL6 de cada agente, indica qué ejecuta por su cuenta y qué prepara para solicitar aprobación (R5 nunca por su cuenta); (2) completa una ficha de política por agente con el formato de modelos/politica-agente.json; (3) dime en qué nivel estoy (Básico, Avanzado o Enterprise global) y cuáles son las 3 próximas acciones. Si puedes ejecutar programas aquí, descarga el kit y verifica con: python3 -m kit politica <ficha.json> y python3 -m kit maturidade. Mi empresa es:
 ```
 
 ## Las 3 partes
@@ -77,7 +77,7 @@ tu intervención. El riesgo indica qué tan graves pueden ser las consecuencias 
 
 | # | Paso | Comando / qué ocurre | Quién |
 |---|---|---|---|
-| 1 | Descargar el kit | `git clone https://github.com/inematds/governanca-ia && cd governanca-ia` | 🧠 o 🤖 |
+| 1 | Descargar el kit | `git clone https://github.com/linnoff88-dev/arckhe-governanca-ia && cd governanca-ia` | 🧠 o 🤖 |
 | 2 | Ejecutar las pruebas | `python3 -m unittest discover -s tests -t .` → `Ran 31 tests … OK` | ⚙️ |
 | 3 | Identificar tu nivel | `python3 -m kit maturidade` (15 preguntas de sí o no) | 🧠 + ⚙️ |
 | 4 | Hacer el inventario | una línea por agente con su función, responsable de negocio, AL y herramientas | 🧠 o 🤖 |
@@ -105,8 +105,8 @@ tu intervención. El riesgo indica qué tan graves pueden ser las consecuencias 
 
 - El mapa de leyes se consultó el 20/12/2026 y sirve como punto de partida para el estudio. Verifica la fuente y la fecha y consulta a un profesional si necesitas asesoría jurídica.
 - Atlas y las cifras del ejemplo son ficticias. El ROI del kit se calcula con tus propios supuestos.
-- La escala de autonomía AL1–AL5 proviene del kit [Niveles de autonomía](https://inematds.github.io/niveis-autonomia/guia/)
-  y el AL6 proviene de [Control AL6](https://github.com/inematds/controle-al6).
+- La escala de autonomía AL1–AL5 proviene del kit [Niveles de autonomía](https://linnoff88-dev.github.io/arckhe-governanca-ia/guia/)
+  y el AL6 proviene de [Control AL6](https://github.com/linnoff88-dev/controle-al6).
 
 ## Pruebas
 
@@ -114,4 +114,4 @@ tu intervención. El riesgo indica qué tan graves pueden ser las consecuencias 
 python3 -m unittest discover -s tests -t .
 ```
 
-Proyectos y cursos gratuitos: https://inema.club · Licencia MIT.
+Proyectos y cursos gratuitos: https://arckhe · Licencia MIT.

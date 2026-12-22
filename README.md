@@ -1,6 +1,6 @@
 # governanca-ia — governança de sistemas e agentes de IA em 3 níveis
 
-[![governanca-ia](guia/assets/banner.jpg)](https://inematds.github.io/governanca-ia/guia/)
+[![governanca-ia](capa/capa.png)](https://linnoff88-dev.github.io/arckhe-governanca-ia/guia/)
 
 **🇧🇷 [Português](README.md) · 🇺🇸 [English](README.en.md) · 🇪🇸 [Español](README.es.md)**
 
@@ -24,14 +24,14 @@ português.
 
 ## 📖 Guia de uso
 
-Guia completo: **https://inematds.github.io/governanca-ia/guia/**
+Guia completo: **https://linnoff88-dev.github.io/arckhe-governanca-ia/guia/**
 
 Construir do zero: [PLAYBOOK.md](PLAYBOOK.md) · [EN](PLAYBOOK.en.md) · [ES](PLAYBOOK.es.md)
 
 ## Pedido para colar na sua IA
 
 ```text
-Use o kit governanca-ia (https://github.com/inematds/governanca-ia) para governar os agentes e automações da minha empresa. Primeiro me pergunte quais agentes existem, o que cada um faz, quem é o dono do negócio de cada um e quais ferramentas eles chamam. Depois: (1) classifique cada ação na régua R1–R5 (R1 leitura, R2 gera local, R3 altera sistema, R4 publica/envia/dado de cliente, R5 pagamento/exclusão/irreversível) e diga, pelo nível de autonomia AL1–AL6 de cada agente, o que ele executa sozinho e o que prepara e pede aprovação (R5 nunca sozinho); (2) preencha uma ficha de política por agente no formato de modelos/politica-agente.json; (3) diga em que nível eu estou (Básico, Avançado ou Enterprise global) e as 3 próximas ações. Se você puder rodar programas aqui, baixe o kit e confira com: python3 -m kit politica <ficha.json> e python3 -m kit maturidade. Minha empresa é:
+Use o kit governanca-ia (https://github.com/linnoff88-dev/arckhe-governanca-ia) para governar os agentes e automações da minha empresa. Primeiro me pergunte quais agentes existem, o que cada um faz, quem é o dono do negócio de cada um e quais ferramentas eles chamam. Depois: (1) classifique cada ação na régua R1–R5 (R1 leitura, R2 gera local, R3 altera sistema, R4 publica/envia/dado de cliente, R5 pagamento/exclusão/irreversível) e diga, pelo nível de autonomia AL1–AL6 de cada agente, o que ele executa sozinho e o que prepara e pede aprovação (R5 nunca sozinho); (2) preencha uma ficha de política por agente no formato de modelos/politica-agente.json; (3) diga em que nível eu estou (Básico, Avançado ou Enterprise global) e as 3 próximas ações. Se você puder rodar programas aqui, baixe o kit e confira com: python3 -m kit politica <ficha.json> e python3 -m kit maturidade. Minha empresa é:
 ```
 
 ## As 3 partes
@@ -76,7 +76,7 @@ quanto pode dar errado.
 
 | # | Passo | Comando / o que acontece | Quem |
 |---|---|---|---|
-| 1 | Baixar o kit | `git clone https://github.com/inematds/governanca-ia && cd governanca-ia` | 🧠 ou 🤖 |
+| 1 | Baixar o kit | `git clone https://github.com/linnoff88-dev/arckhe-governanca-ia && cd governanca-ia` | 🧠 ou 🤖 |
 | 2 | Testar | `python3 -m unittest discover -s tests -t .` → `Ran 31 tests … OK` | ⚙️ |
 | 3 | Ver onde você está | `python3 -m kit maturidade` (15 perguntas sim/não) | 🧠 + ⚙️ |
 | 4 | Fazer o inventário | uma linha por agente: o que faz, dono do negócio, AL, ferramentas | 🧠 ou 🤖 |
@@ -104,8 +104,8 @@ quanto pode dar errado.
 
 - O mapa de leis é ponto de partida para estudo, consultado em 20/12/2026. Não é parecer jurídico: confira a fonte e a data.
 - A Atlas e os números do exemplo são inventados. O ROI do kit é a sua conta, com as suas premissas.
-- A escada de autonomia AL1–AL5 é a do kit [Níveis de autonomia](https://inematds.github.io/niveis-autonomia/guia/); o AL6
-  vem do [Controle AL6](https://github.com/inematds/controle-al6).
+- A escada de autonomia AL1–AL5 é a do kit [Níveis de autonomia](https://linnoff88-dev.github.io/arckhe-governanca-ia/guia/); o AL6
+  vem do [Controle AL6](https://github.com/linnoff88-dev/arckhe-controle-al6).
 
 ## Testes
 
@@ -113,4 +113,4 @@ quanto pode dar errado.
 python3 -m unittest discover -s tests -t .
 ```
 
-Projetos e cursos gratuitos: https://inema.club · Licença MIT.
+Projetos e cursos gratuitos: https://github.com/linnoff88-dev/arckhe-governanca-ia · Licença MIT.

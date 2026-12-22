@@ -1,14 +1,14 @@
 # Handoff — governanca-ia (kit, guia, portal e Telegram publicados; vídeos em andamento)
 
 ## Objetivo
-Pedido do Nei (terminal, 20/12/2026): "quero um novo projeto inema.consult lives1 lives7 analise nao no nosso sistema mas de uma forma geral como gerenciar sistemas e agentes de forma globalr com visao de governanca, publique no portal e divide em 3 partes basico, avancado e enterplise global" + PDF interno `INEMA_Governanca_e_Autonomia.pdf` (cópia em ~/projetos/output/ev-governanca-ia/conteudo/).
+Pedido do Nei (terminal, 20/12/2026): "quero um novo projeto arckhe.consult lives1 lives7 analise nao no nosso sistema mas de uma forma geral como gerenciar sistemas e agentes de forma globalr com visao de governanca, publique no portal e divide em 3 partes basico, avancado e enterplise global" + PDF interno `INEMA_Governanca_e_Autonomia.pdf` (cópia em ~/projetos/output/ev-governanca-ia/conteudo/).
 
 ## Feito (não refazer)
-- Repo público inematds/governanca-ia (main, último commit do código 2c117b5; handoff 7fc26f3). Kit `python3 -m kit` com regua, risco, matriz, politica, evals, evidencias, valor, isolamento, maturidade e jurisdicao. 31 testes (`python3 -m unittest discover -s tests -t .`). Também: docs/01-basico, 02-avancado, 03-enterprise-global; exemplos/atlas (empresa fictícia); PLAYBOOK PT/EN/ES (passos 1–12 rodados do zero no scratchpad, menos o timer systemd do passo 12); FALHAS.md.
-- Guia https://inematds.github.io/governanca-ia/guia/ (+ en/, es/), 200 nas 3; `pronto-para-revisar.py governanca-ia` PRONTO. Corpos em ~/projetos/output/governanca-ia-guia/corpo.{pt,en,es}.html (montar com `novo-guia.py governanca-ia --guarda`).
+- Repo público linnoff88-dev/governanca-ia (main, último commit do código 2c117b5; handoff 7fc26f3). Kit `python3 -m kit` com regua, risco, matriz, politica, evals, evidencias, valor, isolamento, maturidade e jurisdicao. 31 testes (`python3 -m unittest discover -s tests -t .`). Também: docs/01-basico, 02-avancado, 03-enterprise-global; exemplos/atlas (empresa fictícia); PLAYBOOK PT/EN/ES (passos 1–12 rodados do zero no scratchpad, menos o timer systemd do passo 12); FALHAS.md.
+- Guia https://linnoff88-dev.github.io/arckhe-governanca-ia/guia/ (+ en/, es/), 200 nas 3; `pronto-para-revisar.py governanca-ia` PRONTO. Corpos em ~/projetos/output/governanca-ia-guia/corpo.{pt,en,es}.html (montar com `novo-guia.py governanca-ia --guarda`).
 - Revisor independente: PT aprovado 8 (2 termos corrigidos); EN 7 → conferência 8; ES 7 → conferência 9 (tradução tinha traduzido as saídas reais do kit; restauradas em PT com aviso).
 - Portal: portal 15f8050 · inemabuscas 7d278b9 · inemapro 797adb4 (card 🛡️ governanca-ia, projectUpdatesData, enrichment `projeto:governanca-ia-guia`).
-- Telegram INEMA.CONSULT tópico 989 https://t.me/c/3371114549/989 · MENU msg 1003 · INEMA.VIP 306 msg 35876.
+- Telegram ARCKHÉ AI.CONSULT tópico 989 https://t.me/c/3371114549/989 · MENU msg 1003 · ARCKHÉ AI.VIP 306 msg 35876.
 - Lote de vídeo: serviço systemd `ev-governanca-ia` (~/projetos/output/ev-governanca-ia/rodar.sh + pedidos.sh): A EV-governanca-l1 lives1 16:9, B EV-governanca-l7 lives7 16:9, C EV-governanca-l1s lives1 Short, D EV-governanca-l7s lives7 Short; X3_FILA=1. Telas reais em media/01..15.
 - Vigias continua `governanca-embed-l1/l7/l1s/l7s` (v3 msgs 5642–5645, teto 48 h): quando o vídeo tiver URL, ligam ao guia, README, portal e tópico 989.
 - Registros: ~/projetos/output/ev-governanca-ia/SESSAO.md e LINKS.md; wifi/pendencias.md (topo); wifi/FALHAS.md (novo-guia --idiomas traduz pre.saida); revisor-nota e revisor-falhas.

@@ -1,6 +1,6 @@
 # governanca-ia — governance for AI systems and agents in 3 levels
 
-[![governanca-ia](guia/assets/banner-en.jpg)](https://inematds.github.io/governanca-ia/guia/en/)
+[![governanca-ia](capa/capa.png)](https://linnoff88-dev.github.io/arckhe-governanca-ia/guia/en/)
 
 **🇧🇷 [Português](README.md) · 🇺🇸 [English](README.en.md) · 🇪🇸 [Español](README.es.md)**
 
@@ -16,14 +16,14 @@ The kit runs on Python 3 with no dependencies or internet access. The guide is a
 
 ## 📖 User guide
 
-Full guide: **https://inematds.github.io/governanca-ia/guia/en/**
+Full guide: **https://linnoff88-dev.github.io/arckhe-governanca-ia/guia/en/**
 
 Build from scratch: [PT](PLAYBOOK.md) · [EN](PLAYBOOK.en.md) · [ES](PLAYBOOK.es.md)
 
 ## Prompt to paste into your AI
 
 ```text
-Use the governanca-ia kit (https://github.com/inematds/governanca-ia) to govern my company's agents and automations. First, ask me which agents we have, what each one does, who owns it on the business side, and which tools it calls. Then: (1) classify each action on the R1–R5 scale (R1 reading, R2 generating locally, R3 changing a system, R4 publishing/sending/handling customer data, R5 payments/deletion/irreversible actions) and use each agent's AL1–AL6 autonomy level to tell me what it can do on its own and what it must prepare and request approval for (R5 always requires approval); (2) fill out one policy form per agent using the format in modelos/politica-agente.json; (3) tell me my current level (Basic, Advanced, or Global enterprise) and the next 3 actions. If you can run programs here, download the kit and check with: python3 -m kit politica <form.json> and python3 -m kit maturidade. My company is:
+Use the governanca-ia kit (https://github.com/linnoff88-dev/arckhe-governanca-ia) to govern my company's agents and automations. First, ask me which agents we have, what each one does, who owns it on the business side, and which tools it calls. Then: (1) classify each action on the R1–R5 scale (R1 reading, R2 generating locally, R3 changing a system, R4 publishing/sending/handling customer data, R5 payments/deletion/irreversible actions) and use each agent's AL1–AL6 autonomy level to tell me what it can do on its own and what it must prepare and request approval for (R5 always requires approval); (2) fill out one policy form per agent using the format in modelos/politica-agente.json; (3) tell me my current level (Basic, Advanced, or Global enterprise) and the next 3 actions. If you can run programs here, download the kit and check with: python3 -m kit politica <form.json> and python3 -m kit maturidade. My company is:
 ```
 
 ## The 3 parts
@@ -67,7 +67,7 @@ An AL5 agent can run autonomously and still be authorized only for R1 and R2. Au
 
 | # | Step | Command / what happens | Who |
 |---|---|---|---|
-| 1 | Download the kit | `git clone https://github.com/inematds/governanca-ia && cd governanca-ia` | 🧠 or 🤖 |
+| 1 | Download the kit | `git clone https://github.com/linnoff88-dev/arckhe-governanca-ia && cd governanca-ia` | 🧠 or 🤖 |
 | 2 | Run the tests | `python3 -m unittest discover -s tests -t .` → `Ran 31 tests … OK` | ⚙️ |
 | 3 | Assess your current level | `python3 -m kit maturidade` (15 yes/no questions) | 🧠 + ⚙️ |
 | 4 | Build the inventory | one row per agent with what it does, its business owner, its AL, and its tools | 🧠 or 🤖 |
@@ -95,7 +95,7 @@ An AL5 agent can run autonomously and still be authorized only for R1 and R2. Au
 
 - The map of laws is a starting point for research based on sources checked on 20/12/2026. Check the source and date, and seek legal advice for legal decisions.
 - Atlas and the example figures are fictional. The kit calculates ROI using your inputs and assumptions.
-- The AL1–AL5 autonomy scale comes from the [Autonomy Levels](https://inematds.github.io/niveis-autonomia/guia/) kit. AL6 comes from [AL6 Control](https://github.com/inematds/controle-al6).
+- The AL1–AL5 autonomy scale comes from the [Autonomy Levels](https://linnoff88-dev.github.io/arckhe-governanca-ia/guia/) kit. AL6 comes from [AL6 Control](https://github.com/linnoff88-dev/controle-al6).
 
 ## Tests
 
@@ -103,4 +103,4 @@ An AL5 agent can run autonomously and still be authorized only for R1 and R2. Au
 python3 -m unittest discover -s tests -t .
 ```
 
-Free projects and courses: https://inema.club · MIT License.
+Free projects and courses: https://arckhe · MIT License.
